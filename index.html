@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Repositorio Digital Sectorial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/style.css?v=1001">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="burger" type="button" aria-label="Abrir menú"><span>≡</span></button>
+
+  <div class="brand">
+    <img src="assets/img/Logo.png" alt="Logo Nodo Laboral y Previsional">
+    <div class="brand-title">Repositorio Digital Sectorial</div>
+  </div>
+
+  <div class="searchwrap">
+    <span class="icon">🔎</span>
+    <input id="search" type="search" placeholder="Buscar (ej: IPS, DT, SUSESO, SP, anexo 2)" />
+    <button class="search-clear clear-btn" type="button" aria-label="Limpiar búsqueda" style="display:none;">×</button>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</header>
+
+<div class="overlay"></div>
+
+<div class="shell">
+  <aside class="sidebar">
+    <nav class="menu">
+      <a href="index.html" data-keywords="inicio home">Inicio</a>
+
+      <a href="paginas/convenio.html" data-keywords="convenio adhesion">Convenio de Adhesión</a>
+
+      <a href="paginas/anexos-tecnicos.html" data-keywords="anexos tecnicos anexo 1 anexo 2 anexo 3 anexo 4">Anexos Técnicos</a>
+      <a class="sub" href="paginas/anexos-provision-datos.html" data-keywords="provision datos proveedor anexo 1 anexo 2 ips dt suseso sp">
+        Anexos de Provisión de Datos
+      </a>
+      <a class="sub" href="paginas/anexos-consumo-datos.html" data-keywords="consumo datos consumidor anexo 3 anexo 4 ips dt suseso sp">
+        Anexos de Consumo de Datos
+      </a>
+
+      <a href="paginas/reglas-uso.html" data-keywords="reglas uso">Reglas de Uso</a>
+
+      <a href="paginas/datos-disponibles.html" data-keywords="datos disponibles sets ips dt suseso sp fase 1">Datos disponibles</a>
+      <a href="paginas/documentos-nodo.html" data-keywords="documentos nodo manual soporte procedimiento">Documentos Nodo</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+  <section class="card card-intro">
+
+    <h1 class="h1">Inicio</h1>
+
+    <div class="intro-content">
+      <p>
+        El Repositorio Digital Sectorial del Nodo Laboral y Previsional es el espacio oficial destinado a la publicación y mantención de la documentación normativa, técnica y operativa que regula el funcionamiento de la Plataforma de Interoperabilidad del Sector Trabajo
+        y Previsión Social. Su finalidad es asegurar un acceso centralizado, transparente y actualizado a los instrumentos que habilitan y gobiernan el intercambio de información entre las instituciones del sector.
+      </p>
+
+      <p>
+        En este repositorio se resguarda el Convenio de Adhesión, que establece el marco jurídico e institucional bajo el cual las entidades participan en la Plataforma, definiendo las condiciones, 
+        roles y responsabilidades para actuar como proveedoras y/o consumidoras de datos, conforme a las finalidades públicas legalmente habilitadas.
+      </p>
+
+      <p>
+        Asimismo, se publican las Reglas de Uso, que complementan dicho marco normativo, detallando los principios, estándares y procedimientos que rigen la provisión y el consumo de información, 
+        incluyendo los controles de seguridad, privacidad, trazabilidad, niveles de servicio y mecanismos de auditoría necesarios para una operación confiable y responsable.    
+      </p>
+
+      <p>
+        De esta forma, el repositorio constituye la fuente oficial y vigente de la documentación del Nodo, asegurando control de versiones, trazabilidad normativa y correcta implementación del Convenio y sus anexos por parte de las instituciones adheridas.
+      </p>
+    </div>
+
+  </section>
+</main>
+</div>
+
+<script src="assets/app.js?v=1001"></script>
+</body>
+</html>
